@@ -3,6 +3,10 @@
 Regulamin, polityka prywatności i harmonogram pobierany przez aplikację.
 
 - Strona: https://luxproapplications.github.io/odpady-tsb-info/
+- [Regulamin](https://luxproapplications.github.io/odpady-tsb-info/regulamin.html)
+- [Polityka prywatności](https://luxproapplications.github.io/odpady-tsb-info/polityka-prywatnosci.html)
+- [Pomoc i kontakt](https://luxproapplications.github.io/odpady-tsb-info/pomoc.html)
+- [Licencje bibliotek](https://luxproapplications.github.io/odpady-tsb-info/licencje.html)
 - `harmonogram.json` powstaje automatycznie: codzienne zadanie uruchamia `aktualizuj.mjs`,
   który odpytuje wyszukiwarkę MZGO (mzgodg.pl) dla ulic z `ulice.json`.
 - To nie jest oficjalne API. Gdy MZGO zmieni stronę, zadanie kończy się błędem (e-mail z GitHuba),
