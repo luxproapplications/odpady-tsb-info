@@ -1,0 +1,1872 @@
+{
+ "wersja": 20261208,
+ "przykladowe": false,
+ "zrodlo": "MZGO Dąbrowa Górnicza (mzgodg.pl), zabudowa jednorodzinna",
+ "frakcje": [
+  {
+   "kod": "ZM",
+   "nazwa": "Odpady zmieszane",
+   "kolor": "#424242"
+  },
+  {
+   "kod": "TW",
+   "nazwa": "Plastik",
+   "kolor": "#F9A825"
+  },
+  {
+   "kod": "PA",
+   "nazwa": "Papier",
+   "kolor": "#1565C0"
+  },
+  {
+   "kod": "SZ",
+   "nazwa": "Szkło",
+   "kolor": "#2E7D32"
+  },
+  {
+   "kod": "BIO",
+   "nazwa": "Bioodpady",
+   "kolor": "#6D4C2F"
+  },
+  {
+   "kod": "ZIE",
+   "nazwa": "Odpady zielone",
+   "kolor": "#7CB342"
+  },
+  {
+   "kod": "GAB",
+   "nazwa": "Odpady wielkogabarytowe",
+   "kolor": "#8E24AA"
+  }
+ ],
+ "ulice": [
+  {
+   "miejscowosc": "Tucznawa / Sikorka",
+   "nazwa": "Idzikowskiego",
+   "rejon": "R1"
+  },
+  {
+   "miejscowosc": "Tucznawa",
+   "nazwa": "ks. Stanisława",
+   "rejon": "R1"
+  },
+  {
+   "miejscowosc": "Tucznawa",
+   "nazwa": "Łazowska",
+   "rejon": "R1"
+  },
+  {
+   "miejscowosc": "Tucznawa",
+   "nazwa": "Przymiarki",
+   "rejon": "R1"
+  },
+  {
+   "miejscowosc": "Tucznawa",
+   "nazwa": "Siewna",
+   "rejon": "R1"
+  },
+  {
+   "miejscowosc": "Sikorka",
+   "nazwa": "Czajkowa",
+   "rejon": "R1"
+  },
+  {
+   "miejscowosc": "Sikorka",
+   "nazwa": "Gilowa",
+   "rejon": "R1"
+  },
+  {
+   "miejscowosc": "Sikorka",
+   "nazwa": "Grabowa",
+   "rejon": "R2"
+  },
+  {
+   "miejscowosc": "Sikorka",
+   "nazwa": "Hallerczyków",
+   "numery": "parzyste 66-84",
+   "rejon": "R2"
+  },
+  {
+   "miejscowosc": "Sikorka",
+   "nazwa": "Hallerczyków",
+   "numery": "85-211",
+   "rejon": "R2"
+  },
+  {
+   "miejscowosc": "Sikorka",
+   "nazwa": "Pomłynie",
+   "rejon": "R3"
+  },
+  {
+   "miejscowosc": "Sikorka",
+   "nazwa": "Ptasia",
+   "rejon": "R3"
+  },
+  {
+   "miejscowosc": "Sikorka",
+   "nazwa": "Relaksowa",
+   "rejon": "R3"
+  },
+  {
+   "miejscowosc": "Sikorka",
+   "nazwa": "Skowronkowa",
+   "rejon": "R1"
+  },
+  {
+   "miejscowosc": "Sikorka",
+   "nazwa": "Słowikowa",
+   "rejon": "R3"
+  },
+  {
+   "miejscowosc": "Sikorka",
+   "nazwa": "Sokolska",
+   "rejon": "R2"
+  },
+  {
+   "miejscowosc": "Sikorka",
+   "nazwa": "Sowia",
+   "rejon": "R3"
+  },
+  {
+   "miejscowosc": "Sikorka",
+   "nazwa": "Szpakowa",
+   "rejon": "R1"
+  },
+  {
+   "miejscowosc": "Sikorka",
+   "nazwa": "Wilgowa",
+   "rejon": "R3"
+  },
+  {
+   "miejscowosc": "Bugaj",
+   "nazwa": "Batalionów Chłopskich",
+   "rejon": "R2"
+  },
+  {
+   "miejscowosc": "Bugaj",
+   "nazwa": "Borowinowa",
+   "rejon": "R2"
+  },
+  {
+   "miejscowosc": "Bugaj",
+   "nazwa": "Jagodowa",
+   "rejon": "R2"
+  },
+  {
+   "miejscowosc": "Bugaj",
+   "nazwa": "Jałowcowa",
+   "rejon": "R2"
+  },
+  {
+   "miejscowosc": "Bugaj",
+   "nazwa": "Jaśminowa",
+   "rejon": "R2"
+  },
+  {
+   "miejscowosc": "Bugaj",
+   "nazwa": "Wrzosowa",
+   "rejon": "R2"
+  },
+  {
+   "miejscowosc": "Bugaj",
+   "nazwa": "Żurawinowa",
+   "rejon": "R2"
+  }
+ ],
+ "rejony": [
+  {
+   "kod": "R1",
+   "odbiory": [
+    {
+     "data": "2026-12-08",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2026-12-10",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2026-12-19",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2026-12-22",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-01-04",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-01-07",
+     "frakcje": [
+      "TW",
+      "PA",
+      "SZ",
+      "BIO",
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-01-19",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-01-21",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-02-02",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-02-04",
+     "frakcje": [
+      "TW",
+      "PA",
+      "SZ",
+      "BIO",
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-02-16",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-02-18",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-03-02",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-03-04",
+     "frakcje": [
+      "TW",
+      "PA",
+      "SZ",
+      "BIO",
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-03-15",
+     "frakcje": [
+      "GAB"
+     ]
+    },
+    {
+     "data": "2027-03-16",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-03-18",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-03-31",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-04-01",
+     "frakcje": [
+      "TW",
+      "PA",
+      "SZ",
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-04-13",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-04-14",
+     "frakcje": [
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-04-15",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-04-27",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-04-28",
+     "frakcje": [
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-04-29",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-05-06",
+     "frakcje": [
+      "TW",
+      "PA",
+      "SZ"
+     ]
+    },
+    {
+     "data": "2027-05-11",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-05-12",
+     "frakcje": [
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-05-13",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-05-25",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-05-26",
+     "frakcje": [
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-05-29",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-06-03",
+     "frakcje": [
+      "TW",
+      "PA",
+      "SZ"
+     ]
+    },
+    {
+     "data": "2027-06-08",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-06-09",
+     "frakcje": [
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-06-10",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-06-22",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-06-23",
+     "frakcje": [
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-06-24",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-07-01",
+     "frakcje": [
+      "TW",
+      "PA",
+      "SZ"
+     ]
+    },
+    {
+     "data": "2027-07-06",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-07-07",
+     "frakcje": [
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-07-08",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-07-20",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-07-21",
+     "frakcje": [
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-07-22",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-08-03",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-08-04",
+     "frakcje": [
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-08-05",
+     "frakcje": [
+      "TW",
+      "PA",
+      "SZ",
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-08-17",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-08-18",
+     "frakcje": [
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-08-19",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-08-31",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-09-01",
+     "frakcje": [
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-09-02",
+     "frakcje": [
+      "TW",
+      "PA",
+      "SZ",
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-09-07",
+     "frakcje": [
+      "GAB"
+     ]
+    },
+    {
+     "data": "2027-09-14",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-09-15",
+     "frakcje": [
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-09-16",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-09-28",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-09-29",
+     "frakcje": [
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-09-30",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-10-07",
+     "frakcje": [
+      "TW",
+      "PA",
+      "SZ"
+     ]
+    },
+    {
+     "data": "2027-10-12",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-10-13",
+     "frakcje": [
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-10-14",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-10-26",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-10-27",
+     "frakcje": [
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-10-28",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-11-04",
+     "frakcje": [
+      "TW",
+      "PA",
+      "SZ",
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-11-09",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-11-13",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-11-23",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-11-25",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-12-02",
+     "frakcje": [
+      "TW",
+      "PA",
+      "SZ",
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-12-07",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-12-09",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-12-18",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-12-23",
+     "frakcje": [
+      "BIO"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "R2",
+   "odbiory": [
+    {
+     "data": "2026-12-08",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2026-12-10",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2026-12-14",
+     "frakcje": [
+      "SZ",
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2026-12-19",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2026-12-22",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-01-02",
+     "frakcje": [
+      "TW",
+      "PA"
+     ]
+    },
+    {
+     "data": "2027-01-04",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-01-07",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-01-11",
+     "frakcje": [
+      "SZ",
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-01-19",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-01-21",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-02-02",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-02-04",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-02-05",
+     "frakcje": [
+      "TW",
+      "PA"
+     ]
+    },
+    {
+     "data": "2027-02-08",
+     "frakcje": [
+      "SZ",
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-02-16",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-02-18",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-03-02",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-03-04",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-03-05",
+     "frakcje": [
+      "TW",
+      "PA"
+     ]
+    },
+    {
+     "data": "2027-03-08",
+     "frakcje": [
+      "SZ",
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-03-16",
+     "frakcje": [
+      "ZM",
+      "GAB"
+     ]
+    },
+    {
+     "data": "2027-03-18",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-03-31",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-04-01",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-04-02",
+     "frakcje": [
+      "TW",
+      "PA"
+     ]
+    },
+    {
+     "data": "2027-04-12",
+     "frakcje": [
+      "SZ"
+     ]
+    },
+    {
+     "data": "2027-04-13",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-04-14",
+     "frakcje": [
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-04-15",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-04-27",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-04-28",
+     "frakcje": [
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-04-29",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-05-07",
+     "frakcje": [
+      "TW",
+      "PA"
+     ]
+    },
+    {
+     "data": "2027-05-10",
+     "frakcje": [
+      "SZ"
+     ]
+    },
+    {
+     "data": "2027-05-11",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-05-12",
+     "frakcje": [
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-05-13",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-05-25",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-05-26",
+     "frakcje": [
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-05-29",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-06-04",
+     "frakcje": [
+      "TW",
+      "PA"
+     ]
+    },
+    {
+     "data": "2027-06-08",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-06-09",
+     "frakcje": [
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-06-10",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-06-14",
+     "frakcje": [
+      "SZ"
+     ]
+    },
+    {
+     "data": "2027-06-22",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-06-23",
+     "frakcje": [
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-06-24",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-07-02",
+     "frakcje": [
+      "TW",
+      "PA"
+     ]
+    },
+    {
+     "data": "2027-07-06",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-07-07",
+     "frakcje": [
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-07-08",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-07-12",
+     "frakcje": [
+      "SZ"
+     ]
+    },
+    {
+     "data": "2027-07-20",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-07-21",
+     "frakcje": [
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-07-22",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-08-03",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-08-04",
+     "frakcje": [
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-08-05",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-08-06",
+     "frakcje": [
+      "TW",
+      "PA"
+     ]
+    },
+    {
+     "data": "2027-08-09",
+     "frakcje": [
+      "SZ"
+     ]
+    },
+    {
+     "data": "2027-08-17",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-08-18",
+     "frakcje": [
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-08-19",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-08-31",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-09-01",
+     "frakcje": [
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-09-02",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-09-03",
+     "frakcje": [
+      "TW",
+      "PA"
+     ]
+    },
+    {
+     "data": "2027-09-08",
+     "frakcje": [
+      "GAB"
+     ]
+    },
+    {
+     "data": "2027-09-13",
+     "frakcje": [
+      "SZ"
+     ]
+    },
+    {
+     "data": "2027-09-14",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-09-15",
+     "frakcje": [
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-09-16",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-09-28",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-09-29",
+     "frakcje": [
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-09-30",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-10-01",
+     "frakcje": [
+      "TW",
+      "PA"
+     ]
+    },
+    {
+     "data": "2027-10-11",
+     "frakcje": [
+      "SZ"
+     ]
+    },
+    {
+     "data": "2027-10-12",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-10-13",
+     "frakcje": [
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-10-14",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-10-26",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-10-27",
+     "frakcje": [
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-10-28",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-11-05",
+     "frakcje": [
+      "TW",
+      "PA"
+     ]
+    },
+    {
+     "data": "2027-11-08",
+     "frakcje": [
+      "SZ",
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-11-09",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-11-13",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-11-23",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-11-25",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-12-03",
+     "frakcje": [
+      "TW",
+      "PA"
+     ]
+    },
+    {
+     "data": "2027-12-07",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-12-09",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-12-13",
+     "frakcje": [
+      "SZ",
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-12-18",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-12-23",
+     "frakcje": [
+      "BIO"
+     ]
+    }
+   ]
+  },
+  {
+   "kod": "R3",
+   "odbiory": [
+    {
+     "data": "2026-12-08",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2026-12-10",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2026-12-19",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2026-12-22",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-01-02",
+     "frakcje": [
+      "TW",
+      "PA"
+     ]
+    },
+    {
+     "data": "2027-01-04",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-01-07",
+     "frakcje": [
+      "SZ",
+      "BIO",
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-01-19",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-01-21",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-02-02",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-02-04",
+     "frakcje": [
+      "SZ",
+      "BIO",
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-02-05",
+     "frakcje": [
+      "TW",
+      "PA"
+     ]
+    },
+    {
+     "data": "2027-02-16",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-02-18",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-03-02",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-03-04",
+     "frakcje": [
+      "SZ",
+      "BIO",
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-03-05",
+     "frakcje": [
+      "TW",
+      "PA"
+     ]
+    },
+    {
+     "data": "2027-03-15",
+     "frakcje": [
+      "GAB"
+     ]
+    },
+    {
+     "data": "2027-03-16",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-03-18",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-03-31",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-04-01",
+     "frakcje": [
+      "SZ",
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-04-02",
+     "frakcje": [
+      "TW",
+      "PA"
+     ]
+    },
+    {
+     "data": "2027-04-13",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-04-14",
+     "frakcje": [
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-04-15",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-04-27",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-04-28",
+     "frakcje": [
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-04-29",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-05-06",
+     "frakcje": [
+      "SZ"
+     ]
+    },
+    {
+     "data": "2027-05-07",
+     "frakcje": [
+      "TW",
+      "PA"
+     ]
+    },
+    {
+     "data": "2027-05-11",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-05-12",
+     "frakcje": [
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-05-13",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-05-25",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-05-26",
+     "frakcje": [
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-05-29",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-06-03",
+     "frakcje": [
+      "SZ"
+     ]
+    },
+    {
+     "data": "2027-06-04",
+     "frakcje": [
+      "TW",
+      "PA"
+     ]
+    },
+    {
+     "data": "2027-06-08",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-06-09",
+     "frakcje": [
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-06-10",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-06-22",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-06-23",
+     "frakcje": [
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-06-24",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-07-01",
+     "frakcje": [
+      "SZ"
+     ]
+    },
+    {
+     "data": "2027-07-02",
+     "frakcje": [
+      "TW",
+      "PA"
+     ]
+    },
+    {
+     "data": "2027-07-06",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-07-07",
+     "frakcje": [
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-07-08",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-07-20",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-07-21",
+     "frakcje": [
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-07-22",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-08-03",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-08-04",
+     "frakcje": [
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-08-05",
+     "frakcje": [
+      "SZ",
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-08-06",
+     "frakcje": [
+      "TW",
+      "PA"
+     ]
+    },
+    {
+     "data": "2027-08-17",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-08-18",
+     "frakcje": [
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-08-19",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-08-31",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-09-01",
+     "frakcje": [
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-09-02",
+     "frakcje": [
+      "SZ",
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-09-03",
+     "frakcje": [
+      "TW",
+      "PA"
+     ]
+    },
+    {
+     "data": "2027-09-07",
+     "frakcje": [
+      "GAB"
+     ]
+    },
+    {
+     "data": "2027-09-14",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-09-15",
+     "frakcje": [
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-09-16",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-09-28",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-09-29",
+     "frakcje": [
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-09-30",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-10-01",
+     "frakcje": [
+      "TW",
+      "PA"
+     ]
+    },
+    {
+     "data": "2027-10-07",
+     "frakcje": [
+      "SZ"
+     ]
+    },
+    {
+     "data": "2027-10-12",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-10-13",
+     "frakcje": [
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-10-14",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-10-26",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-10-27",
+     "frakcje": [
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-10-28",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-11-04",
+     "frakcje": [
+      "SZ",
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-11-05",
+     "frakcje": [
+      "TW",
+      "PA"
+     ]
+    },
+    {
+     "data": "2027-11-09",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-11-13",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-11-23",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-11-25",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-12-02",
+     "frakcje": [
+      "SZ",
+      "ZIE"
+     ]
+    },
+    {
+     "data": "2027-12-03",
+     "frakcje": [
+      "TW",
+      "PA"
+     ]
+    },
+    {
+     "data": "2027-12-07",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-12-09",
+     "frakcje": [
+      "BIO"
+     ]
+    },
+    {
+     "data": "2027-12-18",
+     "frakcje": [
+      "ZM"
+     ]
+    },
+    {
+     "data": "2027-12-23",
+     "frakcje": [
+      "BIO"
+     ]
+    }
+   ]
+  }
+ ]
+}

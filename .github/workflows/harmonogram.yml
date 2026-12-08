@@ -1,0 +1,64 @@
+name: Harmonogram i strona
+
+on:
+  schedule:
+    - cron: '17 4 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  publikacja:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Pobierz terminy z MZGO
+        id: pobierz
+        continue-on-error: true
+        run: node aktualizuj.mjs
+
+      - name: Zapisz zmiany
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add harmonogram.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Nowe terminy z MZGO"
+            git push
+          elif [ $(( $(date +%s) - $(git log -1 --format=%ct) )) -gt 3888000 ]; then
+            # GitHub wyłącza zadania cykliczne po 60 dniach bez zmian w repozytorium.
+            git commit --allow-empty -m "Podtrzymanie codziennego sprawdzania"
+            git push
+          fi
+
+      - name: Przygotuj stronę
+        run: |
+          mkdir _site
+          cp index.html regulamin.html polityka-prywatnosci.html harmonogram.json _site/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v4
+
+      - name: Zgłoś błąd pobierania
+        if: steps.pobierz.outcome == 'failure'
+        run: |
+          echo "::error::Nie udało się pobrać terminów z MZGO. Na telefonach zostaje poprzedni harmonogram."
+          exit 1
