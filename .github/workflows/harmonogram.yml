@@ -2,7 +2,7 @@ name: Harmonogram i strona
 
 on:
   schedule:
-    - cron: '17 4 * * *'
+    - cron: '17 4 * * 1'
   workflow_dispatch:
   push:
     branches: [main]
@@ -43,7 +43,7 @@ jobs:
             git push
           elif [ $(( $(date +%s) - $(git log -1 --format=%ct) )) -gt 3888000 ]; then
             # GitHub wyłącza zadania cykliczne po 60 dniach bez zmian w repozytorium.
-            git commit --allow-empty -m "Podtrzymanie codziennego sprawdzania"
+            git commit --allow-empty -m "Podtrzymanie cotygodniowego sprawdzania"
             git push
           fi
 
